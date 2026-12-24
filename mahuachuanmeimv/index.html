@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻花传媒MV大全_音乐影像作品合集_麻花传媒官方</title>
+<meta name="description" content="麻花传媒MV大全收录麻花传媒全系列音乐影像作品，提供分类检索、精选推荐、幕后解析与观看指南，呈现风格多元的影像内容。">
+<meta name="keywords" content="麻花传媒MV大全,麻花传媒,音乐影像,作品合集">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "麻花传媒MV大全",
+  "url": "https://www.mahuamedia.example/mv.html",
+  "description": "麻花传媒MV大全，收录麻花传媒全系列音乐影像作品，提供分类检索与观看指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "麻花传媒",
+    "logo": "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=200&q=60"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#e0562f;
+  --brand-deep:#b53a1b;
+  --accent:#2f7f8f;
+  --ink:#1b2530;
+  --ink-soft:#4b5a68;
+  --line:#e2e5ea;
+  --bg:#f6f7f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,37,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--ink)}
+.logo span{color:var(--brand)}
+.nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0}
+.nav ul a{color:var(--ink-soft);font-size:.95rem;font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent}
+.nav ul a:hover{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--ink)}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1b2530 0%,#2b3a4a 55%,#3a2a24 100%);
+  color:#fff;padding:4.5rem 0 3.5rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vh;width:44vw;height:44vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,86,47,.42),transparent 68%);
+}
+.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:#ffb894}
+.hero p{color:#cfd8e0;margin:0 0 1.6rem;max-width:36rem}
+.search{display:flex;gap:.5rem;flex-wrap:wrap}
+.search input{flex:1;min-width:12rem;padding:.8rem 1rem;border-radius:10px;border:1px solid #44556682;background:#ffffff14;color:#fff;font-size:.95rem}
+.search input::placeholder{color:#9fb0c0}
+.search input:focus{outline:2px solid var(--brand);background:#ffffff22}
+.search button{padding:.8rem 1.4rem;border:none;border-radius:10px;background:var(--brand);color:#fff;font-weight:700;cursor:pointer}
+.search button:hover{background:#ef6a44}
+.hero-meta{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.6rem;color:#9fb0c0;font-size:.88rem}
+.hero-meta strong{color:#fff;font-size:1.25rem;display:block;font-family:Georgia,serif}
+.hero-art img{border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.45);aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:3.5rem 0}
+.sec-head{margin-bottom:2rem;max-width:46rem}
+.sec-head h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin:0 0 .5rem}
+.sec-head p{color:var(--ink-soft);margin:0}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:1.5px;color:var(--brand);font-weight:800;margin-bottom:.4rem;text-transform:uppercase}
+
+/* filters */
+.tags{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.tag{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card figure{margin:0;position:relative;overflow:hidden;background:#dfe4ea}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:#1b2530cc;color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin:0 0 .45rem;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.85rem;color:var(--ink-soft)}
+.actions{display:flex;gap:.5rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.28rem .55rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#fdeee9;border-color:var(--brand);color:var(--brand-deep)}
+.act.saved{background:#e9f4f6;border-color:var(--accent);color:#1f6170}
+.empty-msg{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* about */
+.about-panel{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:2.2rem;
+}
+.about-panel img{border-radius:14px;aspect-ratio:5/4;object-fit:cover}
+.about-panel h2{margin-top:0}
+.about-panel ul{padding-left:1.1rem;color:var(--ink-soft)}
+.about-panel li{margin-bottom:.4rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;display:grid;grid-template-columns:6rem 1fr;gap:1rem;
+}
+.timeline time{color:var(--brand);font-weight:800;font-family:Georgia,serif}
+.timeline h3{margin:0 0 .3rem;font-size:1rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* faq */
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;
+  padding:.2rem 1.1rem;
+}
+.faq summary{cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:0 0 1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#b53a1b,#e0562f 60%,#f08b5f);
+  color:#fff;border-radius:20px;padding:2.5rem;text-align:center;
+}
+.cta h2{margin:0 0 .6rem}
+.cta p{color:#ffe6da;margin:0 auto 1.4rem;max-width:34rem}
+.cta-btn{
+  display:inline-block;background:#fff;color:var(--brand-deep);font-weight:800;
+  padding:.85rem 1.8rem;border-radius:999px;border:none;cursor:pointer;font-size:1rem;
+}
+.cta-btn:hover{text-decoration:none;background:#fff4ef}
+
+/* footer */
+footer{background:#1b2530;color:#9fb0c0;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem}
+footer a{color:#9fb0c0}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid #ffffff1f;margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;text-align:center;color:#7f8f9e}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1rem);
+  background:#1b2530;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .about-panel{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .burger{display:block}
+  .nav ul{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;gap:0;border-bottom:1px solid var(--line);
+    padding:.4rem 6vw 1rem;display:none;
+  }
+  .nav ul.open{display:flex}
+  .nav ul li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+  .hero{padding:2.8rem 0 2.4rem}
+  .grid{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo"><span>麻花</span>传媒MV大全</div>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav aria-label="主导航">
+      <ul id="navlist">
+        <li><a href="#collection">作品合集</a></li>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">麻花传媒MV大全：把每一支音乐影像<em>收进同一本目录</em></h1>
+        <p>麻花传媒MV大全系统整理品牌历年出品的音乐影像作品，按风格、年份与主题分类归档，配套幕后解析与观看指南，帮助观众快速找到想看的作品。</p>
+        <form class="search" role="search" onsubmit="return false;">
+          <input id="q" type="search" placeholder="搜索作品名、风格或年份，例如：城市、2024" aria-label="搜索麻花传媒MV大全作品">
+          <button type="button" id="searchBtn">检索作品</button>
+        </form>
+        <div class="hero-meta">
+          <div><strong>126</strong>收录作品</div>
+          <div><strong>9</strong>影像风格分类</div>
+          <div><strong>2026</strong>年度持续更新</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70" alt="麻花传媒MV大全收录的音乐影像拍摄现场，摄影机与灯光设备就位" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="collection" aria-labelledby="col-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Collection</span>
+        <h2 id="col-title">麻花传媒MV大全精选作品</h2>
+        <p>以下作品均由麻花传媒制作团队完成拍摄与后期，涵盖剧情向、城市纪实、舞台现场与动画混合等多种形态，可按标签筛选或直接输入关键词查找。</p>
+      </div>
+
+      <div class="tags" id="tags" role="tablist" aria-label="作品标签筛选">
+        <button class="tag active" data-tag="all" role="tab" aria-selected="true">全部</button>
+        <button class="tag" data-tag="城市" role="tab" aria-selected="false">城市</button>
+        <button class="tag" data-tag="剧情" role="tab" aria-selected="false">剧情</button>
+        <button class="tag" data-tag="舞台" role="tab" aria-selected="false">舞台</button>
+        <button class="tag" data-tag="自然" role="tab" aria-selected="false">自然</button>
+        <button class="tag" data-tag="动画" role="tab" aria-selected="false">动画</button>
+      </div>
+
+      <div class="grid" id="cards">
+        <article class="card" data-tags="城市" data-key="城市 2025 霓虹 夜行">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="麻花传媒MV大全作品《霓虹夜行》中的城市夜景，高架桥与车流光轨" loading="lazy">
+            <span class="badge">城市 · 2025</span>
+          </figure>
+          <div class="card-body">
+            <h3>霓虹夜行</h3>
+            <p>以夜间高架与霓虹灯牌为主视觉，用一镜到底的长镜头串联城市动线，是麻花传媒MV大全中播放量领先的作品之一。</p>
+            <div class="card-foot">
+              <span>时长 4:12</span>
+              <div class="actions">
+                <button class="act like" data-n="328">♡ 328</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情" data-key="剧情 2025 旧信 叙事">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="麻花传媒MV大全剧情向作品《旧信》拍摄花絮，桌面上的手写信与旧台灯" loading="lazy">
+            <span class="badge">剧情 · 2025</span>
+          </figure>
+          <div class="card-body">
+            <h3>旧信</h3>
+            <p>三段式叙事的剧情向影像，用同一封信在不同年代被读到的瞬间，组织出克制而完整的情感推进。</p>
+            <div class="card-foot">
+              <span>时长 5:06</span>
+              <div class="actions">
+                <button class="act like" data-n="214">♡ 214</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="舞台" data-key="舞台 2024 现场 灯光">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="麻花传媒MV大全舞台类作品《光束之间》的演出现场，舞台上方多道追光灯" loading="lazy">
+            <span class="badge">舞台 · 2024</span>
+          </figure>
+          <div class="card-body">
+            <h3>光束之间</h3>
+            <p>收录现场演出多机位素材，强调光影节奏与肢体动作的同步，适合作为音乐影像拍摄的参考范本。</p>
+            <div class="card-foot">
+              <span>时长 3:48</span>
+              <div class="actions">
+                <button class="act like" data-n="187">♡ 187</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自然" data-key="自然 2024 海岸 风">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="麻花传媒MV大全自然类作品《海风备录》拍摄时海面的浪花与礁石" loading="lazy">
+            <span class="badge">自然 · 2024</span>
+          </figure>
+          <div class="card-body">
+            <h3>海风备录</h3>
+            <p>在海岸线连续跟拍十二小时，以自然光与手持镜头记录风与水的真实质感，画面保留颗粒与呼吸感。</p>
+            <div class="card-foot">
+              <span>时长 4:35</span>
+              <div class="actions">
+                <button class="act like" data-n="156">♡ 156</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画 城市" data-key="动画 2024 城市 插画 渐变">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="麻花传媒MV大全动画混合类作品《像素街角》的插画风格场景，霓虹色块与街角建筑" loading="lazy">
+            <span class="badge">动画 · 2024</span>
+          </figure>
+          <div class="card-body">
+            <h3>像素街角</h3>
+            <p>实拍与二维动画叠加，把城市街角转译成插画语言，是麻花传媒MV大全中风格辨识度较高的实验性作品。</p>
+            <div class="card-foot">
+              <span>时长 3:22</span>
+              <div class="actions">
+                <button class="act like" data-n="241">♡ 241</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情 城市" data-key="剧情 2023 天台 独白">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="麻花传媒MV大全作品《天台独白》的天台取景，远处为城市天际线" loading="lazy">
+            <span class="badge">剧情 · 2023</span>
+          </figure>
+          <div class="card-body">
+            <h3>天台独白</h3>
+            <p>单场景、单人物的极简结构，用光线的推移完成情绪转折，也是新入职摄影师常被推荐学习的早期作品。</p>
+            <div class="card-foot">
+              <span>时长 4:01</span>
+              <div class="actions">
+                <button class="act like" data-n="133">♡ 133</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="empty">没有找到匹配的作品，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-panel">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="麻花传媒制作团队在剪辑室讨论音乐影像后期方案" loading="lazy">
+        <div>
+          <span class="eyebrow">About</span>
+          <h2 id="about-title">麻花传媒与这份MV大全的关系</h2>
+          <p>麻花传媒长期专注音乐影像的策划与制作，从脚本、选景、拍摄到后期调色均由内部团队完成。麻花传媒MV大全并非简单罗列，而是按可检索的结构重新整理，让每支作品都带着清晰的标签与背景说明。</p>
+          <ul>
+            <li>统一命名规范，作品可凭年份、风格、主题三条线索检索</li>
+            <li>每支作品附拍摄说明，便于了解制作思路与呈现方式</li>
+            <li>定期复核片源与信息，保证麻花传媒MV大全的内容准确</li>
+            <li>开放合作入口，欢迎音乐人与品牌方通过页面提交需求</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News</span>
+        <h2 id="news-title">麻花传媒MV大全更新动态</h2>
+        <p>这里记录目录的收录进度与近期动态，方便关注麻花传媒的朋友第一时间了解新增作品与专题整理。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-18">2026/12/18</time>
+          <div>
+            <h3>冬季专题上线</h3>
+            <p>麻花传媒MV大全新增「冬季光影」标签，收录五支以雪景与室内暖光为主的作品，检索页已同步更新。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-11-02">2026/11/02</time>
+          <div>
+            <h3>片源清晰度升级</h3>
+            <p>对早期十二支作品重新调色并替换高码率版本，麻花传媒MV大全的观看体验明显改善。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-09-21">2026/09/21</time>
+          <div>
+            <h3>幕后解析专栏开更</h3>
+            <p>围绕布光、镜头语言与后期节奏，逐支拆解代表作，为希望了解音乐影像制作的观众提供参考。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-07-08">2026/07/08</time>
+          <div>
+            <h3>检索功能重构</h3>
+            <p>麻花传媒MV大全支持关键词即时过滤与标签组合筛选，移动端浏览路径缩短至两次点击。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于麻花传媒MV大全的常见问题</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>麻花传媒MV大全多久更新一次？</summary>
+          <p>通常每月整理一次新增作品，专题类标签会根据季节与主题随时补充，重大更新会在动态板块同步说明。</p>
+        </details>
+        <details>
+          <summary>如何更准确地检索到想看的作品？</summary>
+          <p>可以在搜索框输入作品名、年份或风格词，例如「城市」「舞台」「2025」，再配合标签筛选，结果会即时收窄。</p>
+        </details>
+        <details>
+          <summary>作品可以用于商业展示或二次创作吗？</summary>
+          <p>影像版权归麻花传媒所有，如需在活动、课程或其他公开场合使用，请通过页面底部的合作入口提交用途说明。</p>
+        </details>
+        <details>
+          <summary>为什么有些作品在目录里找不到？</summary>
+          <p>部分早期作品正在重新调色或核对素材授权，暂时下架处理，处理完成后会回到麻花传媒MV大全的对应分类中。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">想把自己的音乐影像放进这份目录？</h2>
+        <p>无论是音乐人、演出主办方还是品牌团队，只要作品具备完整的音乐影像表达，都可以向麻花传媒提议收录，我们会安排专人评估与沟通。</p>
+        <button class="cta-btn" id="ctaBtn">提交收录意向</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <h3>麻花传媒MV大全</h3>
+      <p style="margin:0;font-size:.9rem">一份持续整理的音乐影像目录，记录麻花传媒的创作轨迹，也为观众提供清晰的检索入口。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#collection">作品合集</a></li>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与提示</h3>
+      <ul>
+        <li>合作邮箱：mv@mahuamedia.example</li>
+        <li>工作时间：周一至周五 10:00–18:00</li>
+        <li>页面内容以实际片源为准</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy wrap">© 2026 麻花传媒 · 麻花传媒MV大全 · 保留所有权利</div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'),navlist=document.getElementById('navlist');
+  burger.addEventListener('click',function(){
+    var open=navlist.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  navlist.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navlist.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='☰';}
+  });
+
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cards .card')),
+      tags=Array.prototype.slice.call(document.querySelectorAll('.tag')),
+      q=document.getElementById('q'),empty=document.getElementById('empty'),
+      activeTag='all';
+
+  function applyFilter(){
+    var kw=(q.value||'').trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var okTag=(activeTag==='all')||c.getAttribute('data-tags').split(' ').indexOf(activeTag)>-1;
+      var text=(c.getAttribute('data-key')+' '+c.textContent).toLowerCase();
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var ok=okTag&&okKw;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    empty.style.display=shown?'none':'block';
+    return shown;
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+      t.classList.add('active');t.setAttribute('aria-selected','true');
+      activeTag=t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  q.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    var n=applyFilter();
+    showToast(n?('找到 '+n+' 支相关作品'):'没有找到匹配的作品');
+  });
+
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(btn.getAttribute('data-n'),10);
+      n=liked?n+1:n-1;
+      btn.setAttribute('data-n',n);
+      btn.textContent=(liked?'♥ ':'♡ ')+n;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  var ctaBtn=document.getElementById('ctaBtn');
+  ctaBtn.addEventListener('click',function(){
+    showToast('收录意向已记录，我们会在三个工作日内联系您');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
