@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖舞_抖舞教学入门_抖舞短视频舞蹈</title>
+<meta name="description" content="抖舞是面向短视频时代的舞蹈内容品牌，提供抖舞教学、舞种解析、热门舞步与线下课程信息，帮助零基础爱好者轻松上手热门抖舞。">
+<meta name="keywords" content="抖舞,抖舞教学,抖舞入门,短视频舞蹈,热门舞步,舞蹈课程">
+<link rel="canonical" href="https://www.douwu-brand.com/">
+<meta property="og:title" content="抖舞_抖舞教学入门_抖舞短视频舞蹈">
+<meta property="og:description" content="抖舞是面向短视频时代的舞蹈内容品牌，提供抖舞教学、舞种解析、热门舞步与线下课程信息。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5dff;
+  --brand-dark:#1a3bb8;
+  --accent:#ff5a7a;
+  --accent-soft:#ffe6ec;
+  --ink:#151a2d;
+  --ink-soft:#4b5470;
+  --line:#e2e6f2;
+  --bg:#f6f8fd;
+  --surface:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,26,45,.08);
+  --shadow-lg:0 18px 48px rgba(21,26,45,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,Sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05rem,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:nowrap;
+}
+.logo{
+  font-weight:800;font-size:1.45rem;letter-spacing:.04em;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo span{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--accent);display:inline-block;
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.main-nav a{
+  padding:.45rem .75rem;border-radius:10px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;white-space:nowrap;
+}
+.main-nav a:hover{background:var(--accent-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;margin-left:auto;
+}
+.search-box{
+  display:flex;gap:.35rem;margin-left:1rem;
+}
+.search-box input{
+  width:8.5rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,93,255,.16)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.45rem .8rem;font-size:.88rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef2ff 0%,#fff 55%,var(--accent-soft) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:clamp(2.4rem,6vw,4.6rem) 1.1rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,var(--accent-soft) 62%)}
+.hero p.lead{color:var(--ink-soft);max-width:34rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;cursor:pointer;border:0;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,255,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{min-width:5.5rem}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow-lg);
+  aspect-ratio:4/3.4;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;bottom:-.9rem;left:-.6rem;background:#fff;border-radius:14px;
+  padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);
+  border:1px solid var(--line);
+}
+.hero-badge strong{display:block;color:var(--accent);font-size:1.05rem}
+
+/* sections */
+.section{padding:clamp(2.2rem,5.5vw,4rem) 1.1rem}
+.section-inner{max-width:1200px;margin:0 auto}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.5rem;
+}
+.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,93,255,.25)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#cfd8f5}
+.card-media{position:relative;overflow:hidden;background:#e8ecfb}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;font-size:.82rem;color:var(--ink-soft)}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.24rem .7rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s;display:flex;align-items:center;gap:.25rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.like-btn.liked .heart{transform:scale(1.25)}
+.heart{display:inline-block;transition:transform .2s}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.24rem .7rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.fav-btn.faved{background:#e9eeff;border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:4/3}
+.checklist{display:grid;gap:.55rem;margin:1rem 0 0}
+.checklist li{display:flex;gap:.55rem;font-size:.94rem;color:var(--ink-soft)}
+.checklist li::before{content:"✓";color:var(--brand);font-weight:800}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-weight:800;color:var(--brand);font-size:1.5rem;display:block;margin-bottom:.35rem;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:700;transition:transform .22s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);margin:.3rem 0 1rem}
+.faq-item.open .faq-a{max-height:24rem}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,var(--brand) 0%,#4a6bff 55%,var(--accent) 140%);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+}
+.band strong{display:block;font-size:clamp(1.4rem,3vw,2rem)}
+.band span{font-size:.84rem;opacity:.9}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
+.comment-box textarea{
+  width:100%;min-height:5.4rem;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem .85rem;font-family:inherit;font-size:.92rem;resize:vertical;color:var(--ink);
+}
+.comment-box textarea:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,93,255,.14)}
+.comment-actions{display:flex;gap:.6rem;align-items:center;margin-top:.7rem;flex-wrap:wrap}
+.comment-list{margin-top:1.2rem;display:grid;gap:.8rem}
+.comment{display:flex;gap:.75rem;padding:.8rem;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.avatar{
+  width:2.4rem;height:2.4rem;flex:0 0 2.4rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.comment-body strong{font-size:.9rem;display:block}
+.comment-body p{font-size:.88rem;color:var(--ink-soft);margin:.15rem 0 0}
+.empty-hint{color:var(--ink-soft);font-size:.9rem;padding:.8rem 0}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.15rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .26s,transform .26s;
+  z-index:120;box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#101528;color:#c9d1ea;padding:2.6rem 1.1rem 1.4rem}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer li{font-size:.88rem;margin-bottom:.4rem;color:#9fabc9}
+.footer-about p{font-size:.88rem;color:#9fabc9;max-width:22rem}
+.footer-bottom{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b97b6;
+}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:2rem}
+  .hero-media{max-width:34rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .search-box input{width:7rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem .8rem 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.7rem .6rem;border-radius:10px}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .search-box{order:3;width:100%;margin:.5rem 0 0}
+  .search-box input{flex:1;width:auto}
+  .split{grid-template-columns:1fr}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr}
+  .hero-badge{left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo"><span></span>抖舞</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">品牌介绍</a>
+      <a href="#courses">舞步课程</a>
+      <a href="#steps">入门四步</a>
+      <a href="#about">教学团队</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索舞步或课程" aria-label="搜索抖舞舞步或课程">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="intro">
+    <div class="hero-inner">
+      <div>
+        <p class="eyebrow">Douwu Dance Studio</p>
+        <h1>抖舞：让每个想跳舞的人，都能在十五秒内找到<em>自己的节奏</em></h1>
+        <p class="lead">抖舞专注短视频时代的舞蹈内容创作与教学。我们把流行的热门舞步拆解成可复现的动作单元，用镜头语言重新讲述节奏，让零基础的爱好者也能在家庭、公园或练功房里完成一次流畅的抖舞表演。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看热门抖舞课程</a>
+          <a class="btn btn-ghost" href="#steps">先看入门四步</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>拆解舞步</span></div>
+          <div><strong>48</strong><span>期主题教学</span></div>
+          <div><strong>12万</strong><span>学员跟练</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=900&q=80" alt="舞者在明亮练功房中练习抖舞动作" loading="eager" width="900" height="760">
+        <figcaption class="hero-badge">本周热门<strong>抖舞 · 8秒卡点版</strong></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section alt" id="courses">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow">Dance Library</p>
+        <h2>热门抖舞舞步库</h2>
+        <p>从入门级的慢速律动，到需要完整身体控制的卡点组合，每一支抖舞都标注了难度、时长与适用场景。你可以按舞种筛选，也可以直接搜索舞步名称。</p>
+      </div>
+      <div class="chips" id="chips" role="tablist" aria-label="舞种筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="基础">基础律动</button>
+        <button class="chip" data-cat="卡点">短视频卡点</button>
+        <button class="chip" data-cat="街舞">街舞融合</button>
+        <button class="chip" data-cat="国风">国风抖舞</button>
+      </div>
+      <div class="grid grid-3" id="courseGrid">
+        <article class="card" data-cat="基础">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=700&q=80" alt="抖舞基础律动学员跟随节拍练习肩部动作" loading="lazy" width="700" height="440">
+            <span class="tag">基础律动</span>
+          </div>
+          <div class="card-body">
+            <h3>抖舞入门第一课：肩颈与重心</h3>
+            <p>以拍点为单位建立身体记忆，重点解决耸肩、抢拍和重心不稳三个常见问题。</p>
+            <div class="card-meta">
+              <span>8 分钟</span><span>零基础</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">238</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="卡点">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=80" alt="舞者在街头进行短视频卡点抖舞拍摄" loading="lazy" width="700" height="440">
+            <span class="tag">短视频卡点</span>
+          </div>
+          <div class="card-body">
+            <h3>八秒卡点抖舞：爆点动作设计</h3>
+            <p>拆解短视频最常用的两段式卡点结构，让动作在镜头切换处自然收束。</p>
+            <div class="card-meta">
+              <span>6 分钟</span><span>进阶</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">412</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="街舞">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=700&q=80" alt="街舞舞者在练功房进行抖舞动作组合训练" loading="lazy" width="700" height="440">
+            <span class="tag">街舞融合</span>
+          </div>
+          <div class="card-body">
+            <h3>抖舞 × 爵士：松弛感手臂线条</h3>
+            <p>借用爵士的延伸感，让抖舞的手部动作从“用力”变成“有方向”。</p>
+            <div class="card-meta">
+              <span>11 分钟</span><span>进阶</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">356</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="国风">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=700&q=80" alt="国风抖舞舞者在庭院中展示水袖动作" loading="lazy" width="700" height="440">
+            <span class="tag">国风抖舞</span>
+          </div>
+          <div class="card-body">
+            <h3>国风抖舞：掌位与转身的呼吸</h3>
+            <p>以掌位变化替代大幅位移，在小空间内完成舒展的国风抖舞片段。</p>
+            <div class="card-meta">
+              <span>9 分钟</span><span>零基础</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">289</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="卡点">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=700&q=80" alt="双人抖舞组合在室内进行同步动作练习" loading="lazy" width="700" height="440">
+            <span class="tag">短视频卡点</span>
+          </div>
+          <div class="card-body">
+            <h3>双人镜像抖舞：同步率训练法</h3>
+            <p>镜像动作最容易出现左右反拍，用三组口令练习提升双人抖舞同步率。</p>
+            <div class="card-meta">
+              <span>7 分钟</span><span>进阶</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">174</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="基础">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="抖舞初学者在镜前调整手部基本位置" loading="lazy" width="700" height="440">
+            <span class="tag">基础律动</span>
+          </div>
+          <div class="card-body">
+            <h3>抖舞节奏课：把拍子拆成两半</h3>
+            <p>针对“总是慢半拍”的学员，用分拍数数法重建身体对节拍的直觉。</p>
+            <div class="card-meta">
+              <span>10 分钟</span><span>零基础</span>
+              <button class="like-btn" data-like><span class="heart">♥</span><span class="num">302</span></button>
+              <button class="fav-btn" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>没有找到匹配的抖舞舞步，换个关键词试试，例如“卡点”或“国风”。</p>
+    </div>
+  </section>
+
+  <section class="section" id="steps">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow">How It Works</p>
+        <h2>零基础上手抖舞的四个阶段</h2>
+        <p>抖舞的学习路径并不复杂。多数初学者卡在“看不懂动作”与“跟不上速度”之间，把过程拆成四段，反而更快进入状态。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>听清节拍</h3>
+          <p>先用三遍不跳的聆听建立拍感，确认每一个动作落在拍点还是拍前。</p>
+        </div>
+        <div class="step">
+          <h3>慢速分解</h3>
+          <p>把抖舞动作拆成手、脚、身体三个通道分别练习，再合并成一个完整片段。</p>
+        </div>
+        <div class="step">
+          <h3>镜子对照</h3>
+          <p>用手机横屏录像反向观看，检查手臂是否打开、重心是否原地晃动。</p>
+        </div>
+        <div class="step">
+          <h3>完整呈现</h3>
+          <p>连跳三遍不中断即可尝试拍摄，镜头语言会逼着你把多余动作删干净。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="about">
+    <div class="section-inner">
+      <div class="split">
+        <div>
+          <p class="eyebrow">Our Team</p>
+          <h2>一支懂镜头的抖舞教学团队</h2>
+          <p>抖舞的教研小组由街舞、爵士、中国舞与现代舞背景的成员组成。我们不做“动作搬运”，而是把一支热门抖舞还原成动作单元、节拍结构与情绪走向，再用镜头语言重新编排。这样做的直接好处是：学员学的不是一个死板片段，而是一套可以迁移到新舞步里的思考方式。</p>
+          <p>每支抖舞教学上线前，都会经过三轮测试：内部老师试跳、零基础学员跟练、镜头前实际拍摄。哪一步在手机屏幕里显得含糊，我们就回到那一拍重新设计。</p>
+          <ul class="checklist">
+            <li>平均每支舞步提供 3 种速度版本，方便自由跟练</li>
+            <li>动作要点同步标注，画面与讲解一一对应</li>
+            <li>所有课程配镜面与正面双视角，减少左右混淆</li>
+            <li>定期更新季度热门抖舞，保持内容新鲜度</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf?auto=format&fit=crop&w=800&q=80" alt="抖舞教学团队在排练厅讨论动作编排" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insights">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow">Douwu Insights</p>
+        <h2>关于抖舞的三点观察</h2>
+        <p>过去两年，抖舞从一种内容形式逐渐变成日常表达方式。以下三点，是我们在一线教学与拍摄中反复验证的体会。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=700&q=80" alt="舞者通过短视频镜头回看自己的抖舞动作" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>镜头会放大一切多余的力</h3>
+            <p>在练功房看起来有力的抖舞动作，进了竖屏画面往往显得拥挤。学会精简动作幅度，比单纯追求难度更重要。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=700&q=80" alt="抖舞学员在社区广场跟随音乐练习步伐" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>空间不重要，节奏感才是核心</h3>
+            <p>客厅两平方米、阳台一角、楼梯拐角，只要能容纳一个转身，就能完成大部分入门抖舞。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=80" alt="抖舞练习者在阳光下做热身伸展" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>热身不是流程，而是安全感来源</h3>
+            <p>抖舞动作常包含快速转折与腕部发力，五分钟热身能让第一支舞步从僵硬变得顺滑。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="section-inner">
+      <div class="band">
+        <div><strong>320+</strong><span>已拆解抖舞舞步</span></div>
+        <div><strong>15s</strong><span>平均片段时长</span></div>
+        <div><strong>3 档</strong><span>速度跟练版本</span></div>
+        <div><strong>4.9</strong><span>学员课程评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>抖舞学习常见问题</h2>
+        <p>我们把学员最常问的几个问题整理在这里，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全零基础，可以学抖舞吗？</button>
+          <div class="faq-a"><p>可以。抖舞的教学设计默认学员没有舞蹈经验，第一课从拍点与重心开始，动作幅度小、重复次数多。只要愿意每天练十分钟，两周左右就能完整跳完一支入门抖舞。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">学习抖舞需要很大的场地吗？</button>
+          <div class="faq-a"><p>不需要。大部分入门抖舞以原地动作为主，两平方米的客厅地面就足够。只有涉及大幅位移的卡点组合，才建议到户外或学校空地练习。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">抖舞和街舞、爵士有什么区别？</button>
+          <div class="faq-a"><p>抖舞更像是为竖屏内容而生的表达方式，它大量借用街舞与爵士的动作语汇，但更强调卡点、镜头感与片段完整性，而不是完整作品的叙事结构。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">总是跟不上音乐，有什么办法？</button>
+          <div class="faq-a"><p>先不要跟音乐。用纯节拍器或口数的方式练习动作顺序，等动作变成条件反射后再放原曲。另外把视频调到 0.75 倍速跟练，也是非常有效的过渡手段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">抖舞课程能重复观看吗？</button>
+          <div class="faq-a"><p>可以。页面中的舞步内容支持反复跟练，建议先看分解再跟完整版，每支抖舞至少练习三天，动作才会真正稳定下来。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="talk">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow">Community</p>
+        <h2>学员留言</h2>
+        <p>写下你的抖舞练习感受，或者告诉我们你想学哪一支热门舞步。</p>
+      </div>
+      <div class="comment-box">
+        <textarea id="commentInput" placeholder="说说你最近在练的抖舞动作，或想问的问题……" aria-label="输入抖舞留言"></textarea>
+        <div class="comment-actions">
+          <button class="btn btn-primary" id="postComment" type="button">发布留言</button>
+          <span class="empty-hint" id="commentCount" style="padding:0">共 2 条留言</span>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">岚</div>
+            <div class="comment-body">
+              <strong>小岚</strong>
+              <p>跟着八秒卡点那支抖舞练了四天，终于不用看镜子的提示也能接上爆点动作了。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">舟</div>
+            <div class="comment-body">
+              <strong>阿舟</strong>
+              <p>希望多出一点国风抖舞的内容，掌位讲解特别清楚，家里小客厅也能跳得很舒展。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-about">
+      <div class="logo" style="color:#fff"><span></span>抖舞</div>
+      <p>抖舞是面向短视频时代的舞蹈内容品牌，专注热门舞步拆解、零基础教学与镜头表达训练，让每一次起舞都值得被记录。</p>
+    </div>
+    <div>
+      <h4>内容导航</h4>
+      <ul>
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#courses">舞步课程</a></li>
+        <li><a href="#steps">入门四步</a></li>
+        <li><a href="#about">教学团队</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>热门舞种</h4>
+      <ul>
+        <li><a href="#courses">基础律动抖舞</a></li>
+        <li><a href="#courses">短视频卡点抖舞</a></li>
+        <li><a href="#courses">街舞融合抖舞</a></li>
+        <li><a href="#courses">国风抖舞</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>帮助与反馈</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">学员留言</a></li>
+        <li><a href="#intro">联系我们</a></li>
+        <li><a href="#insights">抖舞观察</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 抖舞 · 保留所有权利</span>
+    <span>抖舞教学 · 抖舞入门 · 热门舞步</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"抖舞",
+  "description":"抖舞是面向短视频时代的舞蹈内容品牌，提供抖舞教学、舞种解析、热门舞步与线下课程信息。",
+  "url":"https://www.douwu-brand.com/",
+  "sameAs":["https://www.douwu-brand.com/"]
+}
+</script>
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  // like
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('liked');
+      var val=parseInt(num.textContent,10);
+      num.textContent=liked?val+1:val-1;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+    });
+  });
+
+  // fav
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faved=btn.classList.toggle('faved');
+      btn.textContent=faved?'已收藏':'收藏';
+      btn.setAttribute('aria-pressed',faved?'true':'false');
+      showToast(faved?'已加入你的抖舞收藏夹':'已取消收藏');
+    });
+  });
+
+  // filter chips
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#courseGrid .card');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeCat='all';
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var match=activeCat==='all'||card.dataset.cat===activeCat;
+      card.style.display=match?'':'none';
+      if(match)visible++;
+    });
+    emptyHint.hidden=visible>0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.dataset.cat;
+      document.getElementById('searchInput').value='';
+      applyFilter();
+    });
+  });
+
+  // search
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var q=searchInput.value.trim().toLowerCase();
+    if(!q){
+      activeCat='all';
+      chips.forEach(function(c){c.classList.remove('active');if(c.dataset.cat==='all')c.classList.add('active');});
+      applyFilter();
+      showToast('请输入舞步或课程关键词');
+      return;
+    }
+    var visible=0;
+    cards.forEach(function(card){
+      var text=card.textContent.toLowerCase()+' '+(card.dataset.cat||'').toLowerCase();
+      var match=text.indexOf(q)!==-1;
+      card.style.display=match?'':'none';
+      if(match)visible++;
+    });
+    emptyHint.hidden=visible>0;
+    showToast(visible>0?'找到 '+visible+' 支相关抖舞舞步':'没有匹配的舞步，换个关键词试试');
+  });
+
+  // faq
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // comments
+  var commentInput=document.getElementById('commentInput');
+  var postComment=document.getElementById('postComment');
+  var commentList=document.getElementById('commentList');
+  var commentCount=document.getElementById('commentCount');
+  var total=2;
+  postComment.addEventListener('click',function(){
+    var txt=commentInput.value.trim();
+    if(!txt){showToast('留言内容不能为空');return;}
+    var wrap=document.createElement('div');
+    wrap.className='comment';
+    var name='舞友'+(total+1);
+    var avatar=document.createElement('div');
+    avatar.className='avatar';
+    avatar.setAttribute('aria-hidden','true');
+    avatar.textContent='我';
+    var body=document.createElement('div');
+    body.className='comment-body';
+    var strong=document.createElement('strong');
+    strong.textContent='你';
+    var p=document.createElement('p');
+    p.textContent=txt;
+    body.appendChild(strong);body.appendChild(p);
+    wrap.appendChild(avatar);wrap.appendChild(body);
+    commentList.insertBefore(wrap,commentList.firstChild);
+    total++;
+    commentCount.textContent='共 '+total+' 条留言';
+    commentInput.value='';
+    showToast('留言已发布');
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
